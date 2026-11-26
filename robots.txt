@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nagahy.com/sitemap.xml
